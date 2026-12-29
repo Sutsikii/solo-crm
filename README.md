@@ -13,4 +13,4 @@ chaque nouvelle version au démarrage.
 ## Code source
 
 Ce dépôt ne contient que les installeurs publiés. Le code est dans
-[Sutsikii/solo-crm-app](https://github.com/Sutsikii/solo-crm-app), sous licence AGPL-3.0.
+[Sutsikii/solo-crm-desktop](https://github.com/Sutsikii/solo-crm-desktop), sous licence AGPL-3.0.
